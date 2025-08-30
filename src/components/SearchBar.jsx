@@ -5,7 +5,7 @@ export default function SearchBar({ query, setQuery, onSearch }) {
         type="text"
         value={query}
         onChange={(e) => setQuery(e.target.value)}
-        placeholder="Enter book title..."
+        placeholder="Enter book title...."
         className="w-64 p-2 border rounded-lg shadow-sm"
       />
       <button
